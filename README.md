@@ -7,6 +7,7 @@
 <ins>17 Mai 2026 :</ins> Sortie de l'extension mineure "Dragonflight"<br>
 <ins>11 Octobre 2026 :</ins> Sortie de l'extension majeure "Champions du Pavillon"<br>
 <ins>15 Novembre 2026 :</ins> Sortie de l'extension mineure "The War Within"<br>
+<ins>13 Décembre 2026 : </ins> Sortie de l'extension majeure "Traque démoniaque"<br>
 
 *Saurez-vous trouver le secret caché du Pavillon du Traqueur ?* <br>
 *<ins>Indice :</ins> Il faut attendre ...*

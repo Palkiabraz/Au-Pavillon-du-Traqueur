@@ -341,7 +341,8 @@ applyFilters();
         'dragonflight': 'Dragonflight',
         'the_war_within': 'The War Within',
         'rassasie_et_hydrate': 'Rassasié & Hydraté',
-        'champions_du_pavillon': 'Champions du Pavillon'
+        'champions_du_pavillon': 'Champions du Pavillon',
+        'traque_demoniaque': 'Traque démoniaque'
     };
 
     // Légendes d'extensions
@@ -351,7 +352,8 @@ applyFilters();
         'dragonflight': 'Disponible dans l\'extension mineure "Dragonflight"',
         'the_war_within': 'Disponible dans l\'extension mineure "The War Within"',
         'rassasie_et_hydrate': 'Disponible dans l\'extension majeure "Rassasié & Hydraté"',
-        'champions_du_pavillon': 'Disponible dans l\'extension majeure "Champions du Pavillon"'
+        'champions_du_pavillon': 'Disponible dans l\'extension majeure "Champions du Pavillon"',
+        'traque_demoniaque': 'Disponible dans l\'extension majeure "Traque démoniaque"'
     };
 
     // Génère une légende d'extension à partir du nom de l'extension, en utilisant les légendes prédéfinies si disponibles

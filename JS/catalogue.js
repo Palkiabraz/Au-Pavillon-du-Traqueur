@@ -381,6 +381,11 @@ applyFilters();
         let audio = calineAudio.get(img);
         if (!audio) {
             audio = new Audio('./Sons/CalineFR.mp3');
+            audio.addEventListener('ended', () => {
+                document.dispatchEvent(new CustomEvent('achievement:unlock', {
+                    detail: { id: 'caline' }
+                }));
+            });
             calineAudio.set(img, audio);
         }
 

@@ -219,7 +219,8 @@ const extraKeywords = {
     'ours': 'piege',
     'renard': 'aspect',
     'rongeur': 'morsure piqure',
-    'draconien inferieur': 'affinite'
+    'draconien inferieur': 'affinite',
+    'regard-noir': 'sceau',
 };
 
 // Bouton "Recherche"

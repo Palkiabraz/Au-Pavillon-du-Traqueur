@@ -373,10 +373,4 @@ h2 {
     .footer a, .footer a:visited {
         font-size: 0.85rem;
     }
-
-@media (max-width: 500px) {
-    .menu .dropdown {
-        min-width: 0px;
-    }
-}
 }

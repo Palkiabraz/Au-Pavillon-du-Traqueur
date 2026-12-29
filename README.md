@@ -9,5 +9,7 @@
 <ins>15 Novembre 2026 :</ins> Sortie de l'extension mineure "The War Within"<br>
 <ins>6 Décembre 2026 : </ins> Sortie de l'extension majeure "Traque démoniaque"<br>
 
+<ins>Note :</ins> L'intégralité de la programmation en JavaScript a été réalisé par Github Copilot<br>
+
 *Saurez-vous trouver le secret caché du Pavillon du Traqueur ?* <br>
 *<ins>Indice :</ins> Il faut attendre ...*
